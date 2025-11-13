@@ -8,7 +8,7 @@ namespace CourseService.Controllers
     [ApiController]
     public class CoursesController : ControllerBase
     {
-        static List<Course> courses = new List<Course>
+        List<Course> courses = new List<Course>
         {
             new Course{Id=1, Title="Microservices Architecture", Instructor="Dr.Allen", Credits = 4},
             new Course{Id=2, Title="Cloud Computing", Instructor="Prof. Smith", Credits = 3},
