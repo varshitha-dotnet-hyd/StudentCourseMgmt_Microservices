@@ -1,0 +1,6 @@
+@StudentCourseManagement_Gateway_HostAddress = http://localhost:5286
+
+GET {{StudentCourseManagement_Gateway_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
